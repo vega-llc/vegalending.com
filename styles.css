@@ -35,3 +35,22 @@ dialog{border:1px solid #536b59;padding:15px;background:#f3f2ed;color:var(--ink)
 @media(max-width:1100px){.method{gap:35px}}
 @media(max-width:760px){.hush-points{grid-template-columns:1fr;gap:12px}.hush-mode{padding:9px 13px;font-size:11px}.method{grid-template-columns:1fr;gap:20px;padding-top:30px}.method-lead{font-size:22px}.method p:not(.method-lead){font-size:14px}}
 .method .line-link{margin-top:26px}
+
+.recall-story{background:#eef0f6;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.recall-story .horology-copy{align-self:center}
+.recall-visual{display:grid;justify-items:center;align-content:center;gap:18px;padding:clamp(24px,4vw,52px);background:radial-gradient(ellipse at 78% 18%,#384a87,transparent 70%),#121e40}
+.recall-window{width:min(100%,420px);background:#fff;color:#172340;border-radius:17px;box-shadow:0 14px 40px #050c2759;padding:17px 20px 6px}
+.recall-bar,.recall-query,.recall-match small{display:flex;align-items:center;gap:9px}
+.recall-bar{font-size:16px;letter-spacing:-.035em;font-weight:600}
+.recall-query{border:1px solid #d6def0;border-radius:8px;padding:9px 11px;margin-top:12px;font-size:14px;background:#f5f7fc}
+.recall-query svg{color:#526487}
+.recall-match{padding:17px 4px}
+.recall-match+.recall-match{border-top:1px solid #e3e8f1}
+.recall-match small{justify-content:space-between;font-size:11px;color:#526487}
+.recall-match strong{display:block;font-size:15px;margin:6px 0 4px;letter-spacing:-.02em}
+.recall-match p{font-size:13px;line-height:1.45;color:#3e4c69}
+.recall-match mark{background:#ffeba5;color:#172340}
+.recall-visual figcaption{color:#ced9fa;letter-spacing:.08em;text-transform:uppercase;font-size:10px;text-align:center;line-height:1.5}
+.recall-story .product-promise br{display:inline}
+@media(min-width:761px) and (max-width:1050px){.recall-story .horology-copy{padding:28px}.recall-story .product-promise{font-size:3.6vw}}
+@media(max-width:760px){.recall-story{grid-template-columns:minmax(0,1fr)}.recall-visual{padding:28px 16px 20px}.recall-window{padding:14px 14px 2px}.recall-story .product-promise{font-size:clamp(23px,6.7vw,34px)}}

@@ -20,7 +20,8 @@ Before publishing, run `git diff --check`, `node --check script.js`, and `xmllin
 
 ## Content and assets
 
-- Product order: AI-Term, HorologyRadar (coming soon), DispatchDesk, HushClear (in development), BallisticTracker, ExpenseOnTheGo, PalmScan AI.
+- Product order: AI-Term, VegaRecall (private beta), HorologyRadar (coming soon), DispatchDesk, HushClear (in development), BallisticTracker, ExpenseOnTheGo, PalmScan AI.
+- VegaRecall links to the public demo at `https://vegarecall.com/#demo`. The illustration uses fictional sample conversations.
 - HorologyRadar links to `https://horologyradar.com/`. Describe it as a product in development; its decorative watch dial is not a product screenshot.
 - HushClear is described at benefit level only; its mode switch is a labeled illustration. The Vega method is presented as how Vega builds, with an inquiry link, not as a product.
 - Keep public development descriptions generic and do not expose private repository links.
