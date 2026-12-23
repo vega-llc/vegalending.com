@@ -20,10 +20,10 @@ Before publishing, run `git diff --check`, `node --check script.js`, and `xmllin
 
 ## Content and assets
 
-- Product order: AI-Term, VegaRecall (private beta), HorologyRadar (coming soon), DispatchDesk, HushClear (in development), BallisticTracker, ExpenseOnTheGo, PalmScan AI.
+- Product order: AI-Term, VegaRecall (private beta), HushClear (in development), HorologyRadar (coming soon), DispatchDesk, BallisticTracker, ExpenseOnTheGo, PalmScan AI. The hero overview tiles and the product sections follow the same order; each tile jumps to its section, and the section links out to the product site where one exists.
 - VegaRecall links to the public demo at `https://vegarecall.com/#demo`. The illustration uses fictional sample conversations.
 - HorologyRadar links to `https://horologyradar.com/`. Describe it as a product in development; its decorative watch dial is not a product screenshot.
-- HushClear is described at benefit level only; its mode switch is a labeled illustration. The Vega method is presented as how Vega builds, with an inquiry link, not as a product.
+- HushClear links to `https://hushclear.com/`. Describe it as in development, in "designed to" language at benefit level only; its mode switch is a labeled illustration. The Vega method is presented as how Vega builds, with an inquiry link, not as a product.
 - Keep public development descriptions generic and do not expose private repository links.
 - AI-Term uses the two user-selected September 2026 screenshots, unaltered. BallisticTracker and ExpenseOnTheGo use actual product captures.
 - DispatchDesk's interactive panel is a labeled interface study, not a live model connection. PalmScan's hand image is a labeled generated concept, not a customer photograph or verified reading.
