@@ -1,31 +1,46 @@
-# Vega LLC Website
+# Vega LLC website
 
-Static marketing site for Vega LLC at `vegalending.com`.
+Static site for [vegalending.com](https://vegalending.com/). Open `index.html` locally for a quick preview. For browser tests, run `python3 -m http.server 8772 --bind 127.0.0.1` in a copy containing just the public site and open [the local preview](http://127.0.0.1:8772/). No build or package installation is required.
 
-## Local Preview
+## Page structure
 
-Run `python3 -m http.server 8772 --bind 127.0.0.1` and open `http://127.0.0.1:8772/`. No build step is required.
+- AITerm is the featured Mac app. The three terminal examples are simulations. The Pro example replays a saved two-step routine. Finding files and explaining errors illustrate free features. The page never executes commands.
+- The catalog separates available apps from previews. Each application has one article and a matching detail template. The filter matches space-separated values in `data-os`. Use `web ios` for browser apps that work on an iPhone or iPad and retain the Web badge. Navigation uses the original section and product anchors.
+- The pricing section links to the product that handles billing. The site collects no payment details. Public developer tools link to their own repositories. Keep descriptions of internal work general, with no private links or implementation details.
+- The product links and dated VegaRecall price schedule work with JavaScript disabled. The script adds interactive examples, filtering, image enlargement, menu behavior, address copying and automatic price updates.
 
-## Repository
+## Content checks
 
-```text
-vega-llc/vegalending.com
-```
+Before changing a price, name or availability, check the owner’s public page and the current release. A project repository alone cannot establish availability. Update the card, detail template, pricing section and page metadata together as applicable.
 
-## Deployment
+| Product | Reference |
+| --- | --- |
+| AITerm | [Installation](https://ai-term.com/#install), [Free vs. Pro](https://ai-term.com/manual/free-vs-pro.html) and [runbooks](https://ai-term.com/manual/runbooks.html) |
+| VegaRecall | [Purchase instructions](https://vegarecall.com/#buy) and [terms](https://vegarecall.com/trial-terms.txt) |
+| PalmScan AI | [Reading prices](https://palmscanai.com/), [preview](https://palmscanai.com/scan) and [photo privacy](https://palmscanai.com/privacy) |
+| HorologyRadar | [Public watch search](https://horologyradar.com/) |
+| ExpenseOnTheGo | [Version 2.0 launch](https://expenseonthego.com/#launch) |
+| BallisticTracker | [Waitlist](https://ballistictracker.com/#waitlist) |
+| HushClear | [Development updates](https://hushclear.com/#features) |
+| DispatchDesk | Labeled interface study. The inquiry link opens a draft addressed to dev@vegalending.com. |
 
-GitHub Pages publishes the repository root from `main` through the generated "pages build and deployment" workflow. The `CNAME` file maps it to `vegalending.com`; `.nojekyll` preserves the plain static files.
+The VegaRecall introductory price expires at 5:12 p.m. Eastern on January 28, 2027. The script reads the deadline from `.intro-price time` in `index.html` and uses the browser clock. Verify the $49 to $79 change on the card and pricing row with an open tab across the deadline. Disable JavaScript to check that both locations show the full schedule. The in-app price is authoritative.
 
-Before publishing, run `git diff --check`, `node --check script.js`, and `xmllint --noout sitemap.xml`. Check responsive layouts, screenshot enlargement, and the interactive panels. Push the approved commit to `main`, confirm the matching Pages workflow succeeds, then verify the live page and its assets. A rollback is a new revert commit of the deployment commit, followed by the same checks and push.
+## Buyer paths
 
-## Content and assets
+- On mobile, check that All apps reaches the catalog and Explore our web apps jumps to PalmScan AI. Select iPhone & iPad and verify PalmScan AI and HorologyRadar under Available in your browser, then ExpenseOnTheGo and BallisticTracker under In development. Check that selecting a hidden app in the menu clears the filter.
+- With Products expanded in the mobile menu, each link below it must activate on the first click or tap. Tabbing to Pricing should leave the list in place until activation.
+- From Pricing, try the Pro example, run it, switch to Find files, then return to Run routine. Both steps should say Saved. For VegaRecall, verify distinct links to the trial, in-app instructions and sample search. For PalmScan, confirm both fictional excerpts open locally before any photo request.
+- Links to these three products use fixed `utm_source=vegalending`, `utm_medium=referral` and a placement and action in `utm_content`. Preserve fragments after the query string. AITerm also accepts a [download referral](https://ai-term.com/assets/site/ref.js) in `ref`. Keep labels free of personal data. Only a payment confirmed by the destination product establishes a paid conversion.
 
-- Product order: AI-Term, VegaRecall (private beta), HushClear (in development), HorologyRadar (coming soon), DispatchDesk, BallisticTracker, ExpenseOnTheGo, PalmScan AI. The hero overview tiles and the product sections follow the same order; each tile jumps to its section, and the section links out to the product site where one exists.
-- VegaRecall links to the public demo at `https://vegarecall.com/#demo`. The illustration uses fictional sample conversations.
-- HorologyRadar links to `https://horologyradar.com/`. Describe it as a product in development; its decorative watch dial is not a product screenshot.
-- HushClear links to `https://hushclear.com/`. Describe it as in development, in "designed to" language at benefit level only; its mode switch is a labeled illustration. The Vega method is presented as how Vega builds, with an inquiry link, not as a product.
-- Keep public development descriptions generic and do not expose private repository links.
-- AI-Term uses the two user-selected September 2026 screenshots, unaltered. BallisticTracker and ExpenseOnTheGo use actual product captures.
-- DispatchDesk's interactive panel is a labeled interface study, not a live model connection. PalmScan's hand image is a labeled generated concept, not a customer photograph or verified reading.
-- Site typography uses Helvetica Neue with system fallbacks. Fonts within product screenshots remain unchanged.
-- Contact email: `dev@vegalending.com`.
+## Visual assets
+
+- Keep the original September 2026 AITerm captures unchanged. The BallisticTracker and ExpenseOnTheGo previews use actual captures. The palm photograph is an illustration. The search and transcript examples use fictional text.
+- The landscape in `assets/vega-range.webp` is original generated artwork. The compact mark is derived from Vega’s existing logo. HushClear and HorologyRadar use their public site marks. The social sharing image is `assets/vega-social.jpg`.
+- The site uses local images and system fonts. Full product captures load when their preview opens.
+
+## Verification and deployment
+
+Run `git diff --check`, `node --check script.js` and `xmllint --noout sitemap.xml`. Test the main links, platform filters, deep links, image enlargement, keyboard focus, mobile navigation and reduced motion. Verify that all assets and destinations resolve. Keep local output and private campaign material out of the public site.
+
+GitHub Pages serves the repository root from `main` in `vega-llc/vegalending.com`. The `CNAME` file maps the domain and `.nojekyll` preserves static assets. Publishing requires separate approval. After an authorized deployment, verify the matching Pages workflow, domain and rendered assets. To roll back, revert the deployment commit and verify the resulting Pages run.
