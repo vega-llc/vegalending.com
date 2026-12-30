@@ -39,6 +39,12 @@ The VegaRecall introductory price expires at 5:12 p.m. Eastern on January 28, 20
 - The landscape in `assets/vega-range.webp` is original generated artwork. The compact mark is derived from Vega’s existing logo. HushClear and HorologyRadar use their public site marks. The social sharing image is `assets/vega-social.jpg`.
 - The site uses local images and system fonts. Full product captures load when their preview opens.
 
+## Optional purchase measurement
+
+The consent controls in `index.html` and `measurement.js` keep direct product links available. Only opted-in ordinary clicks use the referral handoff. The browser verifies that the receiving product supports measurement before navigating. The footer lets visitors withdraw and delete linked records. Respect browser privacy signals.
+
+The private reporting service matches product referrals to verified transactions. It treats product visits and checkout attempts separately from paid customers. When adding or renaming a tracked link, update the destination allowlist on the product service before publishing the website. Keep payment checks and private reporting files outside this repository.
+
 ## Verification and deployment
 
 Run `git diff --check`, `node --check script.js` and `xmllint --noout sitemap.xml`. Test the main links, platform filters, deep links, image enlargement, keyboard focus, mobile navigation and reduced motion. Verify that all assets and destinations resolve. Keep local output and private campaign material out of the public site.

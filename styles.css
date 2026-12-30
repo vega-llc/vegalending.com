@@ -412,3 +412,18 @@ mark { background: #faedb4 }
 }
 html:not(.js) :is(.task-controls,.filters,[data-show],.icon-button,#replay,#show-routine) { display: none }
 html:not(.js) .terminal > noscript { display: block; padding: 0 var(--pad) 1.5em; font-size: 14px; color: #d4dfe3 }
+
+/* Optional measurement stays in the page flow and never blocks a product link. */
+#measurement { background: var(--soft); font-size: 14px; color: var(--ink) }
+.choice-row,.choice-row div { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+.choice-row { justify-content:space-between; padding-block:9px }
+#how-counted,#measurement-settings { text-decoration:underline; text-underline-offset:3px; min-height:32px }
+.choice-row div button { padding:7px 17px; border:1px solid #708c88; border-radius:9px; font-weight:550; min-height:40px }
+.choice-row div button:hover { background:white }
+#measurement-info p,#choice-status:not(:empty) { padding-bottom:12px; max-width:90ch }
+#measurement-settings { color:white }
+@media(max-width:860px) {
+  .choice-row { justify-content:center; text-align:center; gap:4px }
+  .choice-row div button { min-height:44px }
+  .footer-inner { flex-wrap:wrap }
+}

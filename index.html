@@ -19,8 +19,9 @@
   <link rel="icon" href="assets/vega-mark.webp" type="image/webp">
   <link rel="apple-touch-icon" href="assets/vega-logo.png">
   <link rel="preload" as="image" href="assets/vega-range.webp">
-  <link rel="stylesheet" href="styles.css?v=20261230c">
+  <link rel="stylesheet" href="styles.css?v=20261230d">
   <script src="script.js?v=20261230c" defer></script>
+  <script src="measurement.js?v=20261230" defer></script>
   <script type="application/ld+json">
   {
     "@context":"https://schema.org","@type":"Organization","name":"Vega LLC",
@@ -85,6 +86,17 @@
   </div>
 </header>
 
+<aside id="measurement" aria-label="Optional measurement" hidden>
+  <div class="wrap choice-row">
+    <p>May Vega link this visit to purchases for 30 days? <button id="how-counted" type="button" aria-expanded="false" aria-controls="measurement-info">How it works</button></p>
+    <div><button id="allow-count" type="button">Allow</button><button id="decline-count" type="button">No thanks</button></div>
+  </div>
+  <div class="wrap" id="measurement-info" hidden>
+    <p>If you allow it, Vega saves a random code in this browser. When you follow a product link, that product can set its own first-party referral cookie. We compare visits and referrals with verified AITerm, VegaRecall and PalmScan AI purchases and reversals. We use encrypted payment references and a coded buyer identifier to avoid counting repeat purchases. The report contains totals only.</p>
+    <p>The measurement database holds no names, email addresses, card details, photos or chat content. We keep referral records for up to 30 days. Choose Measurement settings below to withdraw and delete the linked records. This won’t affect any purchase. You can use the site without accepting.</p>
+  </div>
+  <p class="wrap" id="choice-status" role="status"></p>
+</aside>
 <main id="main">
   <section class="hero" aria-labelledby="headline">
     <div class="wrap feature">
@@ -347,6 +359,7 @@
   <div class="wrap footer-inner">
     <span>© 2026 Vega LLC</span>
     <address>PO Box 6061, Hoboken, NJ 07030</address>
+    <button id="measurement-settings" type="button" hidden>Measurement settings</button>
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
