@@ -1,0 +1,10 @@
+[data-vega-verify]:not(:empty){padding:.4rem 0;display:flex;align-items:center;flex-wrap:wrap;gap:.6rem}
+[data-vega-verify] button{font:600 14px/1.4 system-ui,sans-serif;border:1px solid #8fa9c3;padding:.6rem .8rem;background:#e6eff9;color:#16416c;border-radius:.6rem;cursor:pointer}
+[data-vega-verify] button:disabled{cursor:progress;opacity:.75}
+[data-vega-choice]{margin:1rem auto;padding:0 1rem;width:100%;max-width:54rem;box-sizing:border-box;clear:both}
+.vega-counts:not(:empty){display:flex;align-items:center;justify-content:center;gap:.65rem;flex-wrap:wrap;color:#37475a;background:#f3f6fa;border:1px solid #cbd8e5;padding:.85rem 1rem;border-radius:.9rem;text-align:left;font:14px/1.5 system-ui,sans-serif}
+.vega-counts small{font:inherit;color:inherit;flex:1 1 21rem;overflow-wrap:anywhere;letter-spacing:normal;text-transform:none}
+.vega-counts button[type=button]{font:600 14px/1.4 system-ui,sans-serif;color:#16416c;background:white;letter-spacing:normal;min-height:44px;text-transform:none;border:1px solid #8fa9c3;border-radius:.55rem;padding:.55rem .8rem;cursor:pointer}
+.vega-counts button[type=button]:hover{background:#e6eff9}
+.vega-counts button[type=button]:focus-visible{outline:3px solid #186abd;outline-offset:2px}
+@media(prefers-color-scheme:dark){.vega-counts:not(:empty){color:#edf3fb;background:#182535;border-color:#465976}.vega-counts button[type=button]{color:white;background:#203857}.vega-counts button[type=button]:hover{background:#325580}}
