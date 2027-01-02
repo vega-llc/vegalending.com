@@ -9,7 +9,7 @@
   const endpoint = 'https://vega-commercial.vega-llc.workers.dev/v1/web';
   const key = 'vega.counts.choice.v1', staff = 'vega.counts.staff', qa = 'vega.counts.qa';
   const visit = 'vega.counts.visit.v1.' + product;
-  const channels = ['google','reddit','x','vegalending','instagram','facebook','youtube','tiktok','direct','other'];
+  const channels = ['google','reddit','x','vegalending','instagram','facebook','youtube','tiktok','linkedin','direct','other'];
   const query = new URLSearchParams(location.search);
   const excluded = query.get('vega_staff') === '1' || query.has('vega_qa') ||
     ['qa','test','staff','internal'].includes((query.get('utm_source') || '').toLowerCase());
